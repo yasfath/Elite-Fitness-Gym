@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Image/icon.png" type="image/x-icon">  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,
+    700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" 
+    rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>University Website</title>
+</head>
+<body>
+    
+<!-----------header------------------->
+
+        <section class="sub-header">
+            <nav>
+                <a href="index.html"><img src="Image/logo.png"></a>
+                <div class="nav-links" id="navLinks">
+                    <i class="fa fa-times" onclick="hideMenu()"></i>
+                    <ul>
+                        <li> <a href="index.html">HOME</a></li>
+                        <li> <a href="about.html">ABOUT</a></li>
+                        <li> <a href="club.html">CLUB</a></li>
+                        <li> <a href="blog.html">BLOG</a></li>
+                        <li> <a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </div>
+                <i class="fa fa-bars" onclick="showMenu()"></i>
+            </nav>
+            <h1>Club Pictures</h1>
+        </section>
+
+
+<!-----------Club Pictures------------------->
+     
+<section class="club">
+    <h1>THE ELITE EXPERIENCE</h1>
+    <p>Step into Elite Fitness and experience a world-class training environment. Our gyms are equipped with state-of-the-art machines, modern training zones, and expert trainers, all designed to help you push your limits and achieve real results.</p>
+
+    <div class="row">
+        <div class="club-col">
+            <img src="Image/club_pic1.png" alt="Elite Fitness Gym Interior">
+            <div class="layer"></div>
+        </div>
+
+        <div class="club-col">
+            <img src="Image/club_pic2.png" alt="Elite Fitness Training Area">
+            <div class="layer"></div>
+        </div>
+
+        <div class="club-col">
+            <img src="Image/club_pic3.png" alt="Elite Fitness Cardio Machines">
+            <div class="layer"></div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="club-col">
+            <img src="Image/club_pic4.jpg" alt="Elite Fitness Strength Equipment">
+            <div class="layer"></div>
+        </div>
+
+        <div class="club-col">
+            <img src="Image/club_pic5.jpg" alt="Elite Fitness Free Weights Area">
+            <div class="layer"></div>
+        </div>
+
+        <div class="club-col">
+            <img src="Image/club_pic6.png" alt="Elite Fitness Premium Facilities">
+            <div class="layer"></div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-----------footer------------------->
+
+    <section class="footer">
+    <h4>ABOUT US!</h4>
+    <p>ELITE FITNESS: A 20-YEAR FITNESS LEGACY<br>
+       Celebrating two decades of excellence, Elite Fitness stands at the forefront of health and wellness. Spanning over 10,000 sq.ft., our state-of-the-art facility offers premium equipment, expert trainers, and a motivating environment to help you achieve your fitness goals.</p>
+    
+    <div class="icons">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <p><i class="fa fa-heart-o"></i> 2026 Elite Fitness Pvt. Ltd. All Rights Reserved.</p>
+</section>
+<!-----------javascript------------------->
+
+        <script>
+            var navLinks = document.getElementById("navLinks");
+
+            function showMenu(){
+                navLinks.style.right ="0";
+            }
+            function hideMenu(){
+                navLinks.style.right ="-200px";
+            }
+
+            
+        </script>
+</body>
+</html>
